@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  --color-orange-primary: #f58220;
+  --color-orange-dark: #e06d0a;
+  --color-orange-light: #f9a825;
+  --color-orange-bg-start: #f7941d;
+  --color-orange-bg-end: #fbb040;
+  --color-dark-footer: #1a1a1a;
+  --color-card-bg: #ffffff;
+  --color-card-header: #666666;
+  --font-sans: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  min-height: 100vh;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-orange-primary);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-orange-dark);
+}
